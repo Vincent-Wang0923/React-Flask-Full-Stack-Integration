@@ -1,4 +1,4 @@
-# Week 4: React & Flask Full-Stack Integration
+# Week 4: React & Flask 
 
 ## Architecture
 - **Frontend**: React.js (Functional Components + Hooks)
